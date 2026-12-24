@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Кофейня «Зерно»: меню и заказ</title>
+    <meta name="description" content="Меню с ценами, адрес и часы работы. Заказ в WhatsApp." />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Зерно</h1>
+      <p class="kind">Кофейня с завтраками</p>
+      <dl>
+        <div><dt>Адрес</dt><dd id="address"></dd></div>
+        <div><dt>Часы работы</dt><dd id="hours"></dd></div>
+        <div><dt>Сейчас</dt><dd id="status"></dd></div>
+      </dl>
+      <p class="links">
+        <a id="map" target="_blank" rel="noopener">Как добраться</a>
+        <a id="write" target="_blank" rel="noopener">Написать в WhatsApp</a>
+      </p>
+      <small>Учебный сайт, кофейня вымышлена</small>
+    </header>
+
+    <main>
+      <div id="photos" hidden></div>
+      <div id="menu"></div>
+    </main>
+
+    <form id="order" hidden>
+      <label for="when">Заберу</label>
+      <select id="when">
+        <option>через 20 минут</option>
+        <option>через 40 минут</option>
+        <option>через час</option>
+      </select>
+      <p role="status">Итого <b id="total"></b></p>
+      <a class="button" id="send" target="_blank" rel="noopener">Заказать в WhatsApp</a>
+    </form>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
